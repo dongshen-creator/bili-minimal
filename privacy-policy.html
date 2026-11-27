@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隐私政策 · Bilibili 极简模式</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+      max-width: 720px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      font-size: 15px;
+      line-height: 1.75;
+      color: #18191c;
+      background: #fff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e3e5e7; background: #18191c; }
+      a { color: #4dc4f0; }
+      code { background: #212226; }
+      h2 { border-color: #2f3134; }
+    }
+    h1 { font-size: 26px; margin: 0 0 6px; }
+    .updated { margin: 0 0 32px; font-size: 13px; color: #61666d; }
+    h2 { margin: 34px 0 10px; padding-top: 10px; font-size: 17px; border-top: 1px solid #e3e5e7; }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    code { padding: 1px 5px; font-size: 13px; background: #f6f7f8; border-radius: 5px; }
+    .lead { font-weight: 600; }
+    footer { margin-top: 40px; font-size: 12px; color: #61666d; }
+  </style>
+</head>
+<body>
+  <h1>隐私政策 / Privacy Policy</h1>
+  <p class="updated">最后更新：2026-11-26 · 适用于 Microsoft Edge 加载项「Bilibili 极简模式」</p>
+
+  <p class="lead">本扩展不收集任何数据。</p>
+
+  <h2>1. 我们不收集任何数据</h2>
+  <p>本扩展<strong>不收集、不存储、不上传、不出售、不共享</strong>任何个人信息或浏览数据。具体来说，本扩展不会：</p>
+  <ul>
+    <li>收集浏览历史、访问过的页面或停留时间；</li>
+    <li>读取或上传 Cookie、登录凭据、账号信息；</li>
+    <li>收集设备的硬件信息、IP 地址或位置；</li>
+    <li>记录你的搜索关键词；</li>
+    <li>使用任何分析、统计、崩溃上报或广告 SDK；</li>
+    <li>与任何第三方服务器通信。</li>
+  </ul>
+  <p>本扩展没有任何后端服务，也不存在开发者可以访问的数据通道。</p>
+
+  <h2>2. 在本地保存的内容</h2>
+  <p>本扩展使用浏览器提供的 <code>chrome.storage.sync</code> 保存<strong>你主动选择的设置开关</strong>（例如是否隐藏弹幕、是否隐藏评论区）。这份数据：</p>
+  <ul>
+    <li>只包含一组布尔值和一个总开关，不含任何可以识别你身份的信息；</li>
+    <li>由浏览器自身同步机制管理（若你开启了浏览器同步）；</li>
+    <li>只会发送到浏览器厂商的同步服务（如你启用），开发者无法读取；</li>
+    <li>可以随时在扩展设置里点"恢复默认"，或卸载扩展后清除。</li>
+  </ul>
+  <p>除此之外，本扩展不在本地保存任何内容。</p>
+
+  <h2>3. 页面处理方式</h2>
+  <p>本扩展在 <code>*.bilibili.com</code> 页面上运行，用于：</p>
+  <ul>
+    <li>隐藏页面上指定的 DOM 元素（广告、推广位、弹幕、评论区、推荐流等）；</li>
+    <li>在首页插入一个极简入口页；</li>
+    <li>在视频页插入选集抽屉和工具条；</li>
+    <li>调用页面自身的播放器接口关闭弹幕、实现单集循环。</li>
+  </ul>
+  <p>这些操作<strong>全部在你的浏览器本地完成</strong>，处理结果不会离开你的设备。本扩展不读取页面正文内容用于任何其它用途，不修改网络请求，不注入远程代码。</p>
+
+  <h2>4. 不访问除 B 站外的站点</h2>
+  <p>扩展的 <code>host_permissions</code> 只声明 <code>https://*.bilibili.com/*</code>，因此不会在其它网站上运行，也不会读取其它网站的内容。</p>
+
+  <h2>5. 第三方</h2>
+  <p>本扩展不集成任何第三方服务、SDK 或统计工具。本扩展的代码全部包含在安装包内，不从网络加载任何脚本。</p>
+
+  <h2>6. 儿童隐私</h2>
+  <p>本扩展不收集任何用户数据，因此也不存在针对儿童的专门数据收集行为。</p>
+
+  <h2>7. 政策变更</h2>
+  <p>如果未来版本改变数据处理方式，本政策会同步更新，并在本页面顶部更新"最后更新"日期。重大变更会在扩展的版本说明中提示。</p>
+
+  <h2>8. 免责声明</h2>
+  <p>本扩展是非官方第三方工具，与哔哩哔哩（Bilibili）官方无任何关联、背书或合作关系。"哔哩哔哩"、"Bilibili" 等名称与标识归其权利人所有。</p>
+
+  <h2>9. 联系方式</h2>
+  <p>邮箱：<a href="mailto:luohy2024@shanghaitech.edu.cn">luohy2024@shanghaitech.edu.cn</a><br>
+  项目地址：https://github.com/dongshen-creator/bili-minimal</p>
+  <p>如对本政策有疑问，请通过上述邮箱联系。</p>
+
+  <footer>© 2026 Bilibili 极简模式. 非官方工具。</footer>
+</body>
+</html>
